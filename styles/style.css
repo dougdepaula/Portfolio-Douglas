@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@700;800&display=swap');
+
+:root {
+    --cor-primaria: #8B5A2B;
+    /* Terracota/Marrom Pinhão (Ação e Destaque) */
+    --cor-secundaria: #333333;
+    /* Charcoal/Chumbo (Textos e Títulos) */
+    --cor-terciaria: #FAFAF5;
+    /* Off-white/Bege (Fundo e Respiro) */
+
+    --fonte-primaria: 'Inter', sans-serif;
+    /* Fonte usada para textos gerais */
+    --fonte-secundaria: 'Montserrat', sans-serif;
+    /* Fonte usada para títulos */
+}
+
+/*Remove margens e espaçamentos padrão de todos os elementos */
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo geral do corpo da página */
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-terciaria);
+    color: var(--cor-secundaria);
+}
+
+/* Classe para destacar parte do título com a cor de destaque*/
+
+.titulo-destaque {
+    color: var(--cor-secundaria);
+}
+
+
+/* Seção principal de apresentação */
+
+.apresentacao {
+
+    padding: 6% 18%;
+    /* Espaçamento interno: cima/baixo 8%, lados 15% */
+    display: flex;
+    /* Ativa o flexbox */
+    align-items: center;
+    /*Alinha os itens verticalmente ao centro */
+    justify-content: space-between;
+    /* Espaça os elementos na extremidades */
+    gap: 90px;
+    /* Espaço de respiro entre texto e imagem */
+
+}
+
+/* Div que contém o conteúdo textual da apresentação */
+
+.apresentacao_conteudo {
+    width: 55%;
+    /* Largura fixa da área de conteúdo */
+    display: flex;
+    /* Usa flexbox */
+    flex-direction: column;
+    /* Organiza os itens em coluna (um embaixo do outro) */
+    gap: 60px;
+    /* Espaçamento entre os  elementos internos */
+    max-width: 620px;
+}
+
+/* 1. Estilo da CAIXA que segura a imagem */
+.apresentacao_imagem {
+    width: 45%;
+    /* Menor que o texto (50%) para dar equilíbrio */
+    display: flex;
+    justify-content: center;
+    /* Centraliza a imagem dentro da caixa dela */
+    align-items: center;
+}
+
+/* 2. Estilo da IMAGEM em si (Filha da caixa) */
+.apresentacao_imagem img {
+    width: 100%;
+    /* Ocupa a largura da caixa pai */
+    max-width: 520px;
+    /* Trava para não ficar gigante em telas grandes */
+    height: auto;
+    /* Mantém a proporção */
+    border-radius: 8px;
+    /* Cantos arredondados */
+    box-shadow: 12px 12px 0 rgba(139, 90, 43, 0.85);
+    /* A sombra terracota */
+}
+
+/* Título principal da apresentação */
+.apresentacao_conteudo_titulo {
+
+    font-size: 36px;
+    /* Tamanho da fonte */
+    font-family: var(--fonte-secundaria);
+    /* Usa a fonte de títulos */
+    color: var(--cor-primaria);
+    position: relative;
+}
+
+.apresentacao_conteudo_titulo::after {
+    content: "";
+    display: block;
+    width: 64px;
+    height: 4px;
+    margin-top: 12px;
+    background-color: var(--cor-primaria);
+    border-radius: 2px;
+}
+
+.apresentacao_conteudo_texto {
+    font-size: 18px;
+    /* Tamanho da fonte */
+    font-family: var(--fonte-primaria);
+    /* Usa a fonte para textos */
+    line-height: 1.6;
+}
+
+/*Container dos links (botões de redes sociais, por exemplo) */
+.apresentacao_links {
+    display: flex;
+    /* Ativa o flexbox */
+    flex-direction: column;
+    /* Coloca os links em coluna */
+    align-items: center;
+    /* Centraliza horizontalmente */
+    justify-content: space-between;
+    /* Distribui espaço entre os itens */
+    gap: 32px;
+    /* Espaço entre os links */
+    
+} 
+
+/* Subtitulo da área dos links */
+.apresentacao_links_subtitulo {
+    font-family: var(--fonte-secundaria);
+    /* Fonte do título */
+    font-weight: 400;
+    /* Peso da fonte */
+    font-size: 24px;
+    /*Tamanho da fonte */
+    margin-top: -15px;
+}
+
+/* Estilo dos links que parecem botões*/
+.apresentacao_links_link {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    border: 2px solid var(--cor-primaria);
+    width: 378px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: 600;
+    padding: 14px 0;
+    text-decoration: none;
+    color: var(--cor-primaria);
+    font-family: var(--fonte-primaria);
+    margin-top: -40px;
+
+}
+
+/* Ajuste importante para o ícone SVG não ficar gigante ou minúsculo */
+.apresentacao_links_link img {
+    width: 24px;  /* Tamanho controlado do ícone */
+    height: 24px;
+    fill: currentColor;;
+}
+
+/*Efeito ao passar o mouse sobre o botão */
+.apresentacao_links_link:hover {
+    background-color: var(--cor-primaria);
+    color: var(--cor-terciaria);
+}
+
+/* Rodapé da página */
+
+.rodape {
+    padding: 24px;
+    color: var(--cor-terciaria);
+    background-color: var(--cor-secundaria);
+    text-align: center;
+    font-family: var(--fonte-primaria);
+    font-size: 12px;
+    font-weight: 400;
+
+}
+
+/*Links do menu de navegação */
+.cabecalho {
+    padding: 2% 0% 0% 15%;
+    /* Espaçamento: topo 2%, esquerda 15% */
+}
+
+/* Menu dentro do cabeçalho */
+.cabecalho_menu {
+
+    display: flex;
+    /* Coloca os itens no menu lado a lado */
+    gap: 80px;
+    /*Espaço grande entre os links do menu */
+
+}
+
+.cabecalho_menu_link:hover {
+    color: var(--cor-primaria);
+}
+
+/*Links do menu de navegação */
+.cabecalho_menu_link {
+    font-family: var(--fonte-primaria);
+    /*Fonte padrão */
+    font-size: 18px;
+    /* Tamanho do texto */
+    font-weight: 600;
+    color: var(--cor-secundaria);
+    text-decoration: none;
+}
